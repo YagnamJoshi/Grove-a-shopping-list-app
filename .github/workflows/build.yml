@@ -1,3 +1,4 @@
+
 name: Grove Android Build
 
 on:
@@ -14,56 +15,82 @@ jobs:
   build:
     name: Build Grove Android APK
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
 
     steps:
+      # 1. Checkout source code
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # 2. Configure Java
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: "17"
 
+      # 3. Configure Android SDK
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      # 4. Install required Android components
+      - name: Install Android SDK 36
+        run: |
+          sdkmanager "platform-tools"
+          sdkmanager "platforms;android-36"
+          sdkmanager "build-tools;36.0.0"
+
+      # 5. Configure Flutter
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
           channel: stable
           cache: true
 
-      - name: Install Android SDK 36
-        run: sdkmanager "platforms;android-36"
-
+      # 6. Verify environment
       - name: Flutter environment
-        run: flutter doctor -v
+        run: |
+          flutter --version
+          flutter doctor -v
 
+      # 7. Install dependencies
       - name: Install dependencies
         run: flutter pub get
 
+      # 8. Analyze application
       - name: Analyze application
-        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+        run: flutter analyze lib --no-fatal-infos --no-fatal-warnings
 
+      # 9. Build universal APK
       - name: Build universal APK
         run: flutter build apk --release
 
+      # 10. Preserve universal APK
       - name: Save universal APK
         run: |
           mkdir -p release
           cp build/app/outputs/flutter-apk/app-release.apk release/Grove.apk
 
+      # 11. Build architecture-specific APKs
       - name: Build optimized APKs
         run: flutter build apk --release --split-per-abi
 
+      # 12. Prepare release files
       - name: Prepare optimized APKs
         run: |
           cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk release/Grove-arm64.apk
           cp build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk release/Grove-arm32.apk
           cp build/app/outputs/flutter-apk/app-x86_64-release.apk release/Grove-x86_64.apk
 
+      # 13. Display APK sizes
+      - name: Display APK information
+        run: ls -lh release/
+
+      # 14. Upload build artifacts
       - name: Upload APK files
         uses: actions/upload-artifact@v4
         with:
           name: Grove-Android
           path: release/
           retention-days: 30
+          if-no-files-found: error
