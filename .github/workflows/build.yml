@@ -14,79 +14,113 @@ permissions:
 jobs:
   build:
     name: Build Grove Android APK
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
 
     steps:
-      # 1. Checkout source code
+
+      # 1. Checkout repository
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # 2. Configure Java
+      # 2. Setup Java
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: "17"
 
-      # 3. Configure Android SDK
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
-      # 4. Install required Android components
-      - name: Install Android SDK 36
+      # 3. Locate preinstalled Android SDK
+      - name: Configure Android SDK
+        shell: bash
         run: |
-          sdkmanager "platform-tools"
-          sdkmanager "platforms;android-36"
-          sdkmanager "build-tools;36.0.0"
+          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
 
-      # 5. Configure Flutter
+          echo "Android SDK: $SDK_ROOT"
+
+          SDKMANAGER=$(find "$SDK_ROOT/cmdline-tools" \
+            -type f -name sdkmanager | sort -V | tail -n 1)
+
+          if [ -z "$SDKMANAGER" ]; then
+            echo "ERROR: Android SDK Manager not found"
+            exit 1
+          fi
+
+          echo "SDK Manager: $SDKMANAGER"
+
+          echo "ANDROID_HOME=$SDK_ROOT" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK_ROOT" >> "$GITHUB_ENV"
+          echo "SDKMANAGER=$SDKMANAGER" >> "$GITHUB_ENV"
+
+          dirname "$SDKMANAGER" >> "$GITHUB_PATH"
+          echo "$SDK_ROOT/platform-tools" >> "$GITHUB_PATH"
+
+          "$SDKMANAGER" --version
+
+      # 4. Accept Android SDK licences
+      - name: Accept Android SDK licences
+        shell: bash
+        run: |
+          set +o pipefail
+          yes | "$SDKMANAGER" --sdk_root="$ANDROID_HOME" --licenses
+
+      # 5. Install Android SDK 36
+      - name: Install Android SDK 36
+        shell: bash
+        run: |
+          "$SDKMANAGER" --sdk_root="$ANDROID_HOME" \
+            "platform-tools" \
+            "platforms;android-36" \
+            "build-tools;36.0.0"
+
+      # 6. Setup Flutter
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
           channel: stable
           cache: true
 
-      # 6. Verify environment
-      - name: Flutter environment
+      # 7. Verify build environment
+      - name: Verify environment
         run: |
+          java -version
           flutter --version
           flutter doctor -v
 
-      # 7. Install dependencies
+      # 8. Install Flutter dependencies
       - name: Install dependencies
         run: flutter pub get
 
-      # 8. Analyze application
+      # 9. Analyze application
       - name: Analyze application
         run: flutter analyze lib --no-fatal-infos --no-fatal-warnings
 
-      # 9. Build universal APK
+      # 10. Build universal APK
       - name: Build universal APK
         run: flutter build apk --release
 
-      # 10. Preserve universal APK
+      # 11. Preserve universal APK
       - name: Save universal APK
         run: |
           mkdir -p release
           cp build/app/outputs/flutter-apk/app-release.apk release/Grove.apk
 
-      # 11. Build architecture-specific APKs
+      # 12. Build architecture-specific APKs
       - name: Build optimized APKs
         run: flutter build apk --release --split-per-abi
 
-      # 12. Prepare release files
+      # 13. Prepare APK files
       - name: Prepare optimized APKs
         run: |
           cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk release/Grove-arm64.apk
           cp build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk release/Grove-arm32.apk
           cp build/app/outputs/flutter-apk/app-x86_64-release.apk release/Grove-x86_64.apk
 
-      # 13. Display APK sizes
+      # 14. Display APK information
       - name: Display APK information
         run: ls -lh release/
 
-      # 14. Upload build artifacts
+      # 15. Upload APK artifacts
       - name: Upload APK files
         uses: actions/upload-artifact@v4
         with:
