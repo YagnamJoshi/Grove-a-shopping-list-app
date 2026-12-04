@@ -18,7 +18,7 @@ in one beautiful, intuitive experience.
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Material 3](https://img.shields.io/badge/Material_3-205C37?style=for-the-badge&logo=materialdesign&logoColor=white)
 
-![Build Status](https://github.com/YagnamJoshi/Grove/actions/workflows/build.yml/badge.svg)
+![Build Status](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/actions/workflows/build.yml/badge.svg)
 ![GitHub Release](https://img.shields.io/github/v/release/YagnamJoshi/Grove?include_prereleases&color=205C37)
 ![Downloads](https://img.shields.io/github/downloads/YagnamJoshi/Grove/total?color=205C37)
 ![Stars](https://img.shields.io/github/stars/YagnamJoshi/Grove)
@@ -27,13 +27,13 @@ in one beautiful, intuitive experience.
 
 <br/>
 
-[![Download Grove](https://img.shields.io/badge/Download_Grove-205C37?style=for-the-badge&logo=android&logoColor=white)](https://github.com/YagnamJoshi/Grove/releases)
+[![Download Grove](https://img.shields.io/badge/Download_Grove-205C37?style=for-the-badge&logo=android&logoColor=white)](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/releases)
 
 [Explore Features](#features) ·
 [View Screenshots](#screenshots) ·
 [Installation](#installation) ·
-[Report Bug](https://github.com/YagnamJoshi/Grove/issues) ·
-[Request Feature](https://github.com/YagnamJoshi/Grove/issues)
+[Report Bug](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/issues) ·
+[Request Feature](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/issues)
 
 </div>
 
@@ -280,11 +280,11 @@ The easiest way to install Grove is through GitHub Releases.
 
 <div align="center">
 
-[![Download APK](https://img.shields.io/badge/Download_APK-205C37?style=for-the-badge&logo=android&logoColor=white)](https://github.com/YagnamJoshi/Grove/releases)
+[![Download APK](https://img.shields.io/badge/Download_APK-205C37?style=for-the-badge&logo=android&logoColor=white)](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/releases)
 
 </div>
 
-1. Open the [GitHub Releases](https://github.com/YagnamJoshi/Grove/releases) page.
+1. Open the [GitHub Releases](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/releases) page.
 2. Select the available release.
 3. Download the appropriate APK from the Assets section.
 4. Open the APK on your Android device.
@@ -336,7 +336,7 @@ flutter doctor --android-licenses
 #### Clone the Repository
 
 ```bash
-git clone https://github.com/YagnamJoshi/Grove.git
+git clone https://github.com/YagnamJoshi/Grove-a-shopping-list-app.git
 cd Grove
 ```
 
@@ -469,11 +469,11 @@ The configured workflow generates:
 - x86_64 APK
 
 Build artifacts can be accessed through the
-[GitHub Actions](https://github.com/YagnamJoshi/Grove/actions) page
+[GitHub Actions](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/actions) page
 after a successful workflow run.
 
 Public application releases are managed separately through
-[GitHub Releases](https://github.com/YagnamJoshi/Grove/releases).
+[GitHub Releases](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/releases).
 
 ---
 
@@ -689,8 +689,8 @@ flutter build apk --release
 
 Found a bug or have an idea for Grove?
 
-- [Report a Bug](https://github.com/YagnamJoshi/Grove/issues)
-- [Request a Feature](https://github.com/YagnamJoshi/Grove/issues)
+- [Report a Bug](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/issues)
+- [Request a Feature](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/issues)
 
 Please avoid including personal shopping records,
 private backup files or sensitive information in public issues.
@@ -706,7 +706,7 @@ private backup files or sensitive information in public issues.
 See [CHANGELOG.md](CHANGELOG.md) for detailed version history.
 
 All available application builds can be found in
-[GitHub Releases](https://github.com/YagnamJoshi/Grove/releases).
+[GitHub Releases](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/releases).
 
 ## License
 
@@ -749,9 +749,9 @@ Built with Flutter and a passion for useful software.
 
 If you find Grove useful, consider giving the repository a ⭐
 
-[Download Grove](https://github.com/YagnamJoshi/Grove/releases) ·
-[Report Issues](https://github.com/YagnamJoshi/Grove/issues) ·
-[View Source](https://github.com/YagnamJoshi/Grove)
+[Download Grove](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/releases) ·
+[Report Issues](https://github.com/YagnamJoshi/Grove-a-shopping-list-app/issues) ·
+[View Source](https://github.com/YagnamJoshi/Grove-a-shopping-list-app)
 
 Copyright © 2026 Yagnam Joshi
 
