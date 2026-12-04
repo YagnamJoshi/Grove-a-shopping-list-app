@@ -1,24 +1,39 @@
 
 <div align="center">
 
-<img src="assets/icon.png" width="120" alt="Grove Logo"/>
+<img src="assets/icon.png" width="130" alt="Grove Logo"/>
 
-# Grove
+# 🌿 Grove
 
 ### Shop smarter. Waste less. Stay organised.
 
-A modern, offline-first grocery shopping, pantry management
-and expense tracking application built with Flutter.
+**Your everyday grocery, pantry and expense management companion.**
+
+A modern, offline-first Android application that brings grocery planning,
+household inventory, purchase history and spending analytics together
+in one beautiful, intuitive experience.
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
-![Version](https://img.shields.io/badge/Version-1.0.0-green?style=for-the-badge)
+![Material 3](https://img.shields.io/badge/Material_3-205C37?style=for-the-badge&logo=materialdesign&logoColor=white)
 
-[Download APK](https://github.com/YagnamJoshi/Grove/releases/latest)
-· [Report Bug](https://github.com/YagnamJoshi/Grove/issues)
-· [Request Feature](https://github.com/YagnamJoshi/Grove/issues)
+![Build Status](https://github.com/YagnamJoshi/Grove/actions/workflows/build.yml/badge.svg)
+![GitHub Release](https://img.shields.io/github/v/release/YagnamJoshi/Grove?include_prereleases&color=205C37)
+![Downloads](https://img.shields.io/github/downloads/YagnamJoshi/Grove/total?color=205C37)
+![Stars](https://img.shields.io/github/stars/YagnamJoshi/Grove)
+![Issues](https://img.shields.io/github/issues/YagnamJoshi/Grove)
+![License](https://img.shields.io/github/license/YagnamJoshi/Grove)
+
+<br/>
+
+[![Download Grove](https://img.shields.io/badge/Download_Grove-205C37?style=for-the-badge&logo=android&logoColor=white)](https://github.com/YagnamJoshi/Grove/releases)
+
+[Explore Features](#features) ·
+[View Screenshots](#screenshots) ·
+[Installation](#installation) ·
+[Report Bug](https://github.com/YagnamJoshi/Grove/issues) ·
+[Request Feature](https://github.com/YagnamJoshi/Grove/issues)
 
 </div>
 
@@ -26,145 +41,297 @@ and expense tracking application built with Flutter.
 
 ## About Grove
 
-Grove is an all-in-one grocery and household management
-application designed to simplify everyday shopping.
+Grove is an all-in-one grocery and household management application
+designed to make everyday shopping simpler, smarter and more organised.
 
-Unlike traditional shopping checklist applications,
-Grove combines grocery planning, purchase history,
-pantry inventory, budget management and spending
-analytics into a single intuitive interface.
+Traditional grocery applications often focus only on shopping checklists.
+Grove goes beyond that by connecting shopping lists, purchase records,
+household inventory, product prices and monthly budgets within a
+single application.
 
-The application works entirely offline, keeping
-personal shopping information on the user's device
-without requiring an account or a remote server.
+Built using Flutter and Material 3, Grove offers a modern interface,
+smooth animations, customisable preferences and offline functionality.
+
+Your data stays on your device. No mandatory accounts, subscriptions
+or external servers are required for core functionality.
+
+## Why Grove?
+
+| Feature | Description |
+|---|---|
+| Offline-first | Manage your groceries without an internet connection. |
+| All-in-one | Shopping, pantry, history and expenses in one application. |
+| Privacy-focused | Personal shopping records are stored locally. |
+| Budget-conscious | Monitor spending and manage monthly grocery budgets. |
+| Customisable | Personal categories, stores, favourites and themes. |
+| Modern design | Material 3 interface with smooth animations. |
+| India-friendly | Native Indian Rupee (INR) currency support. |
+| Open source | Transparent and community-driven development. |
+
+---
 
 ## Features
 
-### Shopping Lists
+### 🛒 Smart Shopping Lists
 
 - Create and manage multiple shopping lists.
-- Add, edit and delete grocery items.
-- Adjust quantities and measurement units.
+- Rename, share and delete shopping lists.
+- Add, edit and remove grocery products.
+- Manage quantities using quick increment and decrement controls.
+- Support multiple measurement units.
 - Track estimated and actual purchase prices.
-- Mark items as purchased.
-- Assign categories, priorities and notes.
-- Search and filter products.
-- Reuse frequently purchased products.
-- Track estimated shopping totals.
+- Mark products as purchased.
+- Assign categories, priorities and personal notes.
+- Search and filter grocery items.
+- Access favourite and frequently purchased products.
+- Monitor shopping progress.
+- Calculate estimated shopping totals.
+- Complete shopping trips and save purchase records.
 
-### Purchase History
+### 📜 Purchase History
 
-- Record completed shopping trips.
-- View previous purchases.
-- Track shopping dates and stores.
+- Automatically record completed shopping trips.
+- View previous grocery purchases.
+- Track shopping dates and store information.
 - Review individual purchased products.
+- Search historical purchase records.
+- Edit previous purchase details.
 - Reuse previous shopping lists.
 - Track historical product prices.
+- Manage and delete shopping records.
 
-### Expense Tracking
+### 📊 Expense Tracking and Analytics
 
-- Monitor grocery spending.
-- View spending analytics.
+- Monitor total grocery expenditure.
 - Set monthly grocery budgets.
 - Track remaining budget.
-- Analyse category-wise expenses.
-- Compare recorded product prices across stores.
+- Analyse category-wise spending.
+- Review daily, weekly, monthly and yearly expenses.
+- Identify frequently purchased products.
+- Track historical product prices.
+- Compare recorded prices across stores.
+- Make more informed shopping decisions.
 
-### Pantry Management
+### 📦 Pantry Management
 
 - Maintain household inventory.
-- Track available quantities.
+- Track available product quantities.
 - Configure low-stock thresholds.
 - Record product expiry dates.
 - Identify expired and low-stock products.
-- Add pantry products to shopping lists.
+- Update pantry quantities quickly.
+- Add pantry products directly to shopping lists.
+- Optionally transfer purchased products into pantry inventory.
+- Reduce unnecessary purchases and household waste.
 
-### Personalisation
+### 🎨 Personalisation
 
-- Custom grocery categories.
-- Favourite products.
-- Store management.
-- Light, dark and system themes.
-- Indian Rupee (INR) currency support.
-- Smooth interface animations.
-- Material 3 design.
+- Create and manage custom grocery categories.
+- Manage frequently visited stores.
+- Save favourite products.
+- Choose between light, dark and system themes.
+- Enjoy a responsive Material 3 interface.
+- Access animated dialogs and page transitions.
+- View prices in Indian Rupees (INR).
 
-### Data Management
+### 🔒 Privacy and Data Management
 
 - Offline local data persistence.
-- Manual backup and restore.
+- JSON backup and restore.
 - CSV data export.
-- No mandatory registration.
+- No mandatory account creation.
 - No external backend required.
+- User-controlled data management.
+
+---
 
 ## Screenshots
 
-<!-- Add your actual screenshots before enabling this section.
+<div align="center">
+
+### Main Interface
 
 | Home | Shopping List | Pantry |
 |:---:|:---:|:---:|
-| ![](docs/screenshots/home.png) | ![](docs/screenshots/shopping.png) | ![](docs/screenshots/pantry.png) |
+| <img src="docs/screenshots/home.png" width="240" alt="Grove Home"/> | <img src="docs/screenshots/shopping.png" width="240" alt="Shopping List"/> | <img src="docs/screenshots/pantry.png" width="240" alt="Pantry Management"/> |
 
-| History | Insights | Dark Mode |
+### History and Analytics
+
+| Purchase History | Spending Insights | Dark Mode |
 |:---:|:---:|:---:|
-| ![](docs/screenshots/history.png) | ![](docs/screenshots/insights.png) | ![](docs/screenshots/dark-mode.png) |
+| <img src="docs/screenshots/history.png" width="240" alt="Purchase History"/> | <img src="docs/screenshots/insights.png" width="240" alt="Spending Insights"/> | <img src="docs/screenshots/dark-mode.png" width="240" alt="Dark Mode"/> |
 
--->
+### Management and Customisation
 
-Screenshots coming soon.
+| Add Product | Settings | Categories |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/add-product.png" width="240" alt="Add Product"/> | <img src="docs/screenshots/settings.png" width="240" alt="Settings"/> | <img src="docs/screenshots/categories.png" width="240" alt="Category Management"/> |
+
+</div>
+
+---
+
+## Application Modules
+
+| Module | Functionality |
+|---|---|
+| Home | Dashboard, shopping overview, budget summary and quick actions. |
+| Shopping | Shopping lists, products, quantities, prices and checkout. |
+| History | Previous shopping trips and purchase records. |
+| Insights | Spending analytics, budgets and product price history. |
+| Pantry | Household inventory, expiry tracking and stock management. |
+| Settings | Appearance, categories, stores, backup and restore. |
+
+## Application Workflow
+
+```mermaid
+flowchart LR
+    A[Plan Shopping] --> B[Create Shopping List]
+    B --> C[Add Products]
+    C --> D[Purchase Products]
+    D --> E[Complete Shopping]
+    E --> F[Purchase History]
+    E --> G[Pantry Inventory]
+    F --> H[Spending Analytics]
+    G --> I[Low Stock and Expiry Tracking]
+    I --> B
+    H --> A
+```
+
+Grove connects each stage of household grocery management,
+from planning purchases to tracking inventory and analysing expenses.
+
+---
 
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Flutter | Application framework |
-| Dart | Programming language |
-| Material 3 | User interface |
-| SharedPreferences | Local data persistence |
-| JSON | Data storage and backup |
-| CSV | Data export |
-| Flutter Animations | Interface transitions |
+| Flutter | Cross-platform application framework |
+| Dart | Primary programming language |
+| Material 3 | User interface and design system |
+| SharedPreferences | Local application data persistence |
+| JSON | Structured data storage and backup |
+| CSV | Shopping and expense data export |
+| File Picker | Importing backup files |
+| Share Plus | Sharing shopping lists and exported files |
+| Path Provider | Accessing application storage directories |
+| Flutter Animations | Interactive interface transitions |
+| Gradle | Android application build system |
 | GitHub Actions | Automated Android builds |
+| GitHub Releases | Application distribution |
 
 ## Application Architecture
 
 ```mermaid
 flowchart TD
-    A[Flutter User Interface] --> B[Application State]
+    A[Flutter Material 3 Interface] --> B[Application State]
+
     B --> C[Shopping Lists]
     B --> D[Purchase History]
     B --> E[Pantry Management]
     B --> F[Expense Analytics]
-    C --> G[Local Data Layer]
-    D --> G
-    E --> G
-    F --> G
-    G --> H[SharedPreferences]
-    G --> I[JSON Backup]
-    G --> J[CSV Export]
+    B --> G[Application Settings]
+
+    C --> H[Local Data Layer]
+    D --> H
+    E --> H
+    F --> H
+    G --> H
+
+    H --> I[SharedPreferences]
+    I --> J[Local JSON Data]
+
+    H --> K[Backup and Restore]
+    H --> L[CSV Export]
+
+    K --> M[File Picker]
+    L --> N[Share Plus]
 ```
+
+The current implementation uses Flutter application state
+and SharedPreferences-based local persistence.
+
+A future version may introduce a dedicated database and
+a more modular application architecture as the project grows.
+
+## Data Management
+
+Grove manages several types of locally stored information.
+
+| Data Entity | Information Stored |
+|---|---|
+| Shopping Lists | List names, identifiers and associated products |
+| Products | Names, categories, quantities, units, prices and notes |
+| Purchase History | Shopping dates, stores and purchased products |
+| Pantry | Product quantities, expiry dates and stock thresholds |
+| Categories | Default and user-created product categories |
+| Stores | User-managed shopping locations |
+| Favourites | Frequently used or favourite grocery products |
+| Preferences | Theme, monthly budget and application settings |
+
+---
 
 ## Installation
 
-### Android APK
+### Method 1 — Download Android APK
 
-1. Visit the GitHub Releases page.
-2. Download the latest APK.
-3. Open the APK on your Android device.
-4. Allow installation from the selected source if prompted.
-5. Install and launch Grove.
+The easiest way to install Grove is through GitHub Releases.
 
-[Download Grove](https://github.com/YagnamJoshi/Grove/releases/latest)
+<div align="center">
 
-### Build from Source
+[![Download APK](https://img.shields.io/badge/Download_APK-205C37?style=for-the-badge&logo=android&logoColor=white)](https://github.com/YagnamJoshi/Grove/releases)
+
+</div>
+
+1. Open the [GitHub Releases](https://github.com/YagnamJoshi/Grove/releases) page.
+2. Select the available release.
+3. Download the appropriate APK from the Assets section.
+4. Open the APK on your Android device.
+5. Allow installation from the selected source if prompted.
+6. Install and launch Grove.
+
+### APK Variants
+
+| APK | Recommended Device |
+|---|---|
+| `Grove-v1.0.0.apk` | Universal Android installation |
+| `Grove-v1.0.0-arm64.apk` | Modern ARM64 Android smartphones |
+| `Grove-v1.0.0-arm32.apk` | Older compatible ARM Android devices |
+| `Grove-v1.0.0-x86_64.apk` | Compatible x86 Android devices and emulators |
+
+Available APK variants may differ between releases.
+
+Most modern Android smartphones should use the ARM64 version
+when available.
+
+> Early releases may be marked as pre-releases while dependency
+> compatibility, application testing and release signing are improved.
+
+### Method 2 — Build from Source
 
 #### Prerequisites
 
+Ensure the following software is installed:
+
 - Flutter SDK
-- Dart SDK
-- Android SDK
+- Dart SDK (included with Flutter)
+- Android SDK with API Level 36
+- Compatible Java JDK
 - Android Studio or Visual Studio Code
 - Git
+
+Verify your Flutter environment:
+
+```bash
+flutter doctor -v
+```
+
+Accept Android SDK licences if required:
+
+```bash
+flutter doctor --android-licenses
+```
 
 #### Clone the Repository
 
@@ -179,9 +346,19 @@ cd Grove
 flutter pub get
 ```
 
-#### Run the Application
+#### Analyse Source Code
 
 ```bash
+flutter analyze
+```
+
+#### Run on Android
+
+Connect an Android device with USB debugging enabled
+or start an Android emulator.
+
+```bash
+flutter devices
 flutter run
 ```
 
@@ -191,13 +368,17 @@ flutter run
 flutter run -d chrome
 ```
 
-#### Build Android APK
+> Grove is primarily designed for Android.
+> Some native file operations, backup and export features
+> may not work in the browser.
+
+#### Build Universal APK
 
 ```bash
 flutter build apk --release
 ```
 
-The generated APK will be available at:
+Output location:
 
 ```text
 build/app/outputs/flutter-apk/app-release.apk
@@ -209,66 +390,369 @@ build/app/outputs/flutter-apk/app-release.apk
 flutter build apk --release --split-per-abi
 ```
 
+Output files:
+
+```text
+build/app/outputs/flutter-apk/
+├── app-arm64-v8a-release.apk
+├── app-armeabi-v7a-release.apk
+└── app-x86_64-release.apk
+```
+
 #### Build Android App Bundle
 
 ```bash
 flutter build appbundle --release
 ```
 
-## Privacy
+Output location:
 
-Grove is designed with an offline-first approach.
+```text
+build/app/outputs/bundle/release/app-release.aab
+```
 
-Shopping lists, purchase records, pantry information
-and preferences are stored locally on the user's device.
+Production signing must be configured separately
+before Google Play Store distribution.
 
-No account or remote database is required.
+---
 
-For more information, see [PRIVACY.md](PRIVACY.md).
+## Build Compatibility
 
-## Roadmap
+The current Android build uses the following dependency configuration:
+
+| Component | Version |
+|---|---|
+| Android compile SDK | 36 |
+| File Picker | 10.3.10 |
+| Share Plus | 12.0.2 |
+| Application Version | 1.0.0 |
+| Build Number | 1 |
+
+The File Picker dependency is temporarily pinned to maintain
+compatibility with the current Android build environment.
+
+Newer compatible versions will be evaluated in future releases,
+including available security fixes.
+
+Avoid upgrading all dependencies simultaneously without testing.
+
+The `pubspec.lock` file is maintained in the repository
+to support consistent dependency resolution.
+
+## Automated Builds
+
+Grove uses GitHub Actions for automated Android builds.
+
+The workflow is triggered when:
+
+- Changes are pushed to the `main` branch.
+- Pull requests target the `main` branch.
+- A build is manually triggered.
+
+```mermaid
+flowchart LR
+    A[Git Push] --> B[GitHub Actions]
+    B --> C[Setup Flutter and Android SDK]
+    C --> D[Install Dependencies]
+    D --> E[Static Analysis]
+    E --> F[Build Android APKs]
+    F --> G[Upload Build Artifacts]
+```
+
+### Build Artifacts
+
+The configured workflow generates:
+
+- Universal Android APK
+- ARM64 APK
+- ARM32 APK
+- x86_64 APK
+
+Build artifacts can be accessed through the
+[GitHub Actions](https://github.com/YagnamJoshi/Grove/actions) page
+after a successful workflow run.
+
+Public application releases are managed separately through
+[GitHub Releases](https://github.com/YagnamJoshi/Grove/releases).
+
+---
+
+## Project Structure
+
+```text
+Grove/
+│
+├── .github/
+│   └── workflows/
+│       └── build.yml
+│
+├── android/
+│   └── Android platform configuration
+│
+├── assets/
+│   └── icon.png
+│
+├── docs/
+│   └── screenshots/
+│       ├── home.png
+│       ├── shopping.png
+│       ├── pantry.png
+│       ├── history.png
+│       ├── insights.png
+│       ├── dark-mode.png
+│       ├── add-product.png
+│       ├── settings.png
+│       └── categories.png
+│
+├── lib/
+│   └── main.dart
+│
+├── web/
+│   └── Web platform configuration
+│
+├── .gitignore
+├── analysis_options.yaml
+├── pubspec.yaml
+├── pubspec.lock
+├── CHANGELOG.md
+├── PRIVACY.md
+├── LICENSE
+└── README.md
+```
+
+---
+
+## Privacy and Security
+
+Grove follows an offline-first approach.
+
+- Grocery information is stored locally on the device.
+- No mandatory user account is required.
+- No developer-operated remote database is required.
+- Users can manually export and back up their information.
+- Application data can be removed through device settings.
+
+Local storage should not be considered encrypted storage.
+Exported backup files may contain personal shopping information
+and should be handled carefully.
+
+Operating system backup services may handle application data
+according to device settings.
+
+Read the complete [Privacy Policy](PRIVACY.md).
+
+---
+
+## Development Roadmap
+
+### Phase 1 — Core Application
+
+- [x] Multiple grocery shopping lists
+- [x] Product management
+- [x] Custom categories
+- [x] Store management
+- [x] Purchase history
+- [x] Monthly budgets
+- [x] Spending analytics
+- [x] Product price history
+- [x] Pantry inventory
+- [x] Low-stock and expiry indicators
+- [x] Light and dark themes
+- [x] JSON backup and restore
+- [x] CSV export
+- [x] Android APK compilation
+
+### Phase 2 — Application Improvements
+
+- [ ] Category renaming
+- [ ] Custom category icons and colours
+- [ ] Drag-and-drop category reordering
+- [ ] Subcategories
+- [ ] Recurring shopping lists
+- [ ] Advanced search and filtering
+- [ ] Additional measurement units
+- [ ] Improved spending visualisations
+- [ ] Application onboarding
+- [ ] Additional accessibility improvements
+- [ ] Automated unit and widget tests
+- [ ] Modular code architecture
+- [ ] Dependency compatibility and security improvements
+
+### Phase 3 — Smart Grocery Management
 
 - [ ] Barcode scanning
-- [ ] Advanced category customisation
-- [ ] Recurring shopping lists
+- [ ] Product recognition
+- [ ] Receipt scanning using OCR
+- [ ] Smart shopping suggestions
+- [ ] Automatic shopping list generation
+- [ ] Grocery consumption analysis
+- [ ] Predictive low-stock reminders
 - [ ] Expiry notifications
-- [ ] Home screen widgets
+- [ ] Advanced budget recommendations
+
+### Phase 4 — Platform Expansion
+
 - [ ] SQLite database migration
 - [ ] Optional household synchronisation
-- [ ] Receipt scanning
+- [ ] Shared household shopping lists
+- [ ] Home screen widgets
 - [ ] Multilingual support
+- [ ] Additional currency support
+- [ ] Persistent production release signing
 - [ ] Google Play Store release
+- [ ] Improved web support
+- [ ] Evaluate iOS support
+
+The roadmap represents planned improvements and may evolve
+based on user feedback and development priorities.
+
+---
+
+## Frequently Asked Questions
+
+### Does Grove require an internet connection?
+
+No. Core shopping, pantry, history and expense management
+features work offline.
+
+### Is Grove free?
+
+Grove is an open-source application distributed through GitHub.
+
+### Where is my data stored?
+
+Application information is stored locally on your device.
+
+### Can I transfer my data to another phone?
+
+Grove supports manual JSON backup and restore.
+Export your backup from the old device and import it
+on the new device.
+
+### Can I use Grove on a computer?
+
+Grove can be run through Flutter's web development environment.
+However, some Android-specific features may not work in browsers.
+
+### Will uninstalling Grove delete my data?
+
+Uninstalling the application may remove locally stored information.
+Create a backup before uninstalling or changing devices.
+
+### Is Grove available on Google Play?
+
+Not currently. Google Play Store distribution is planned
+for a future release.
+
+---
 
 ## Contributing
 
 Contributions, suggestions and bug reports are welcome.
 
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Push your branch.
-5. Open a pull request.
+### Getting Started
+
+1. Fork this repository.
+2. Clone your fork.
+3. Create a new feature branch.
+4. Make your changes.
+5. Test your changes.
+6. Commit and push your branch.
+7. Submit a pull request.
+
+```bash
+git checkout -b feature/new-feature
+```
+
+Before submitting a pull request:
+
+```bash
+dart format lib/
+flutter analyze
+flutter build apk --release
+```
+
+### Commit Conventions
+
+| Prefix | Purpose |
+|---|---|
+| `feat:` | New functionality |
+| `fix:` | Bug fixes |
+| `ui:` | User interface improvements |
+| `docs:` | Documentation |
+| `refactor:` | Code restructuring |
+| `perf:` | Performance improvements |
+| `test:` | Testing improvements |
+| `chore:` | Project maintenance |
+
+### Report Issues
+
+Found a bug or have an idea for Grove?
+
+- [Report a Bug](https://github.com/YagnamJoshi/Grove/issues)
+- [Request a Feature](https://github.com/YagnamJoshi/Grove/issues)
+
+Please avoid including personal shopping records,
+private backup files or sensitive information in public issues.
+
+---
+
+## Version History
+
+| Version | Description |
+|---|---|
+| v1.0.0 | Initial Android application release |
+
+See [CHANGELOG.md](CHANGELOG.md) for detailed version history.
+
+All available application builds can be found in
+[GitHub Releases](https://github.com/YagnamJoshi/Grove/releases).
 
 ## License
 
 This project is licensed under the MIT License.
 
-See [LICENSE](LICENSE) for more information.
+You are free to use, modify and distribute this software
+subject to the terms of the licence.
+
+See the [LICENSE](LICENSE) file for more information.
 
 ## Developer
 
-**Yagnam Joshi**
+<div align="center">
 
-[GitHub](https://github.com/YagnamJoshi)
+### Yagnam Joshi
+
+Developer and maintainer of Grove.
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Open Source](https://img.shields.io/badge/Open_Source-205C37?style=flat-square)
+
+[![GitHub](https://img.shields.io/badge/GitHub-YagnamJoshi-181717?style=for-the-badge&logo=github)](https://github.com/YagnamJoshi)
+
+</div>
 
 ---
 
 <div align="center">
 
-Made with Flutter.
+<img src="assets/icon.png" width="65" alt="Grove Logo"/>
 
-**Grove — Your everyday essentials, organised.**
+### Grove
 
-If you find this project useful, consider giving it a star.
+**Your everyday essentials, organised.**
+
+Shop smarter. Waste less. Stay organised.
+
+Built with Flutter and a passion for useful software.
+
+If you find Grove useful, consider giving the repository a ⭐
+
+[Download Grove](https://github.com/YagnamJoshi/Grove/releases) ·
+[Report Issues](https://github.com/YagnamJoshi/Grove/issues) ·
+[View Source](https://github.com/YagnamJoshi/Grove)
+
+Copyright © 2026 Yagnam Joshi
 
 </div>
